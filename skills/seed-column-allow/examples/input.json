@@ -1,0 +1,12 @@
+{
+  "schema": [
+    "id",
+    "total",
+    "status"
+  ],
+  "used": [
+    "id",
+    "total",
+    "status"
+  ]
+}
